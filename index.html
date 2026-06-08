@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Moving Day · Brand Guide Builder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f1ecdf;--paper:#fbf8f0;--paper2:#f6f1e7;--ink:#15140f;--muted:#6b6558;--line:rgba(21,20,15,.14);
+  --black:#000000;--orange:#ffa020;--warm:#f1ecdf;--white:#fbf8f0;--charcoal:#15140f;
+  --display:"Instrument Serif",Georgia,serif;--sans:"Geist",system-ui,-apple-system,Segoe UI,sans-serif;
+  --radius:24px;--shadow:0 18px 55px rgba(21,20,15,.10);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .08 0 0 0 0 .08 0 0 0 0 .06 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}img{max-width:100%;display:block}.display{font-family:var(--display);font-weight:400;letter-spacing:-.035em;line-height:.92}.display em{font-style:italic}.wrap{width:min(1180px,calc(100% - 44px));margin:0 auto}.smallcaps{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.muted{color:var(--muted)}.pill{border:1px solid var(--line);border-radius:999px;padding:9px 14px;background:rgba(251,248,240,.62)}
+.app-header{position:sticky;top:0;z-index:50;background:rgba(241,236,223,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.header-inner{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:26px;height:26px;border-radius:7px;background:var(--ink);position:relative}.brand-mark:after{content:"";position:absolute;right:-5px;top:7px;width:16px;height:10px;background:var(--orange);clip-path:polygon(0 0,100% 0,70% 100%,0 100%)}.brand-name{font-family:var(--display);font-size:27px;letter-spacing:-.04em}.nav-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.btn{appearance:none;border:1px solid var(--line);border-radius:999px;padding:10px 16px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}.btn.orange{background:var(--orange);border-color:rgba(0,0,0,.18);color:#090806}.btn.ghost{background:transparent}.btn:disabled{opacity:.45;cursor:not-allowed}.hero{padding:64px 0 34px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:end}.eyebrow{display:flex;gap:10px;align-items:center;margin-bottom:22px}.dot{width:7px;height:7px;background:var(--ink);border-radius:99px}.hero h1{font-size:clamp(62px,8vw,128px);margin:0}.hero p{max-width:640px;margin:24px 0 0;font-size:18px;color:var(--muted)}.status-panel{background:rgba(251,248,240,.70);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}.status-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.status-card{border:1px solid var(--line);border-radius:18px;padding:15px;background:rgba(255,255,255,.28)}.status-card b{display:block;font-size:22px;line-height:1.1}.status-card span{font-size:11px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.builder{padding:28px 0 70px}.builder-grid{display:grid;grid-template-columns:400px 1fr;gap:22px;align-items:start}.panel{background:rgba(251,248,240,.72);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}.panel-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}.panel-head h2{margin:0;font-size:13px;letter-spacing:.16em;text-transform:uppercase}.panel-body{padding:20px}.field{display:grid;gap:7px;margin-bottom:14px}.field label,.field .label{font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:rgba(255,255,255,.46);border-radius:14px;padding:12px 13px;color:var(--ink);outline:none}.field textarea{resize:vertical;min-height:92px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dropzone{border:1.4px dashed rgba(21,20,15,.28);border-radius:22px;padding:24px;text-align:center;background:rgba(255,255,255,.25);transition:.18s}.dropzone.drag{background:rgba(255,160,32,.16);border-color:var(--orange)}.dropzone input{display:none}.drop-title{font-family:var(--display);font-size:34px;letter-spacing:-.04em}.dropzone p{margin:6px auto 14px;color:var(--muted);max-width:280px}.asset-list{display:grid;gap:12px;margin-top:16px}.asset-item{display:grid;grid-template-columns:68px 1fr;gap:12px;border:1px solid var(--line);background:rgba(251,248,240,.68);border-radius:18px;padding:10px}.asset-thumb{height:68px;border-radius:12px;background:#fff;object-fit:contain;border:1px solid rgba(21,20,15,.08)}.asset-meta{min-width:0}.asset-name{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.asset-meta select{margin-top:7px;padding:8px 10px;border-radius:10px}.color-list{display:grid;gap:10px}.color-row{display:grid;grid-template-columns:1fr 112px 44px;gap:8px;align-items:center}.color-row input[type=color]{padding:3px;height:42px}.preview-shell{min-width:0}.toolbar{position:sticky;top:86px;z-index:20;margin-bottom:14px;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}.guide{background:var(--paper);border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}.guide-hero{background:#000;color:#f8f4e8;padding:72px 70px}.logo-preview-chip{width:280px;height:110px;background:#f8f4e8;border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;margin-bottom:34px}.logo-preview-chip img{max-width:72%;max-height:72%;object-fit:contain}.guide-hero h2{font-size:clamp(56px,7vw,94px);margin:16px 0 0}.guide-hero h2 em{display:block;color:#f8f4e8}.guide-hero p{font-family:var(--display);font-size:24px;line-height:1.15;max-width:690px;color:#f8f4e8;margin:26px 0 42px}.meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:1px solid rgba(255,255,255,.18);padding-top:22px}.meta-row span{display:block;color:rgba(248,244,232,.52);font-size:10px;text-transform:uppercase;letter-spacing:.16em}.meta-row b{font-size:13px;color:#f8f4e8}.guide-body{padding:72px 70px}.guide-section{padding:64px 0;border-top:1px solid var(--line)}.guide-section:first-child{border-top:none;padding-top:0}.section-kicker{display:flex;align-items:center;gap:14px;margin-bottom:22px}.section-title{font-size:clamp(48px,6vw,78px);margin:0 0 20px}.section-copy{max-width:760px;color:var(--muted);margin-bottom:34px}.overview-card{border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.38);padding:22px 26px}.logo-grid{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:18px}.brand-card{border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.38);overflow:hidden;min-height:420px;display:flex;flex-direction:column}.brand-card.dark{background:#000;color:#f8f4e8}.brand-card.brand-bg{background:var(--orange)}.card-top{padding:18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.card-top span:last-child{color:var(--muted);font-size:11px}.dark .card-top span:last-child{color:rgba(248,244,232,.45)}.card-stage{flex:1;display:grid;place-items:center;padding:30px}.card-stage img{max-width:60%;max-height:180px;object-fit:contain}.brand-card.icon .card-stage img{max-width:35%}.card-note{border-top:1px solid rgba(21,20,15,.10);padding:18px 20px;font-size:12px;color:var(--muted)}.dark .card-note{border-color:rgba(248,244,232,.18);color:rgba(248,244,232,.56)}.download{border:1px solid rgba(21,20,15,.16);background:rgba(251,248,240,.78);border-radius:999px;padding:7px 11px;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;text-decoration:none}.download.hidden{display:none}.palette-strip{height:180px;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:22px}.palette-block{position:relative;padding:18px;font-size:12px;font-weight:700;display:flex;align-items:flex-end}.palette-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.swatch-card{border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.38);padding:16px}.swatch-dot{width:28px;height:28px;border-radius:50%;border:1px solid rgba(21,20,15,.16);margin-bottom:12px}.swatch-card b{display:block;margin-bottom:6px}.swatch-card code{font-size:11px;display:block;color:var(--muted);margin-bottom:3px}.type-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.type-card{border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.38);padding:34px}.type-card h3{margin:0 0 20px}.type-sample-display{font-family:var(--display);font-size:48px;letter-spacing:-.04em;line-height:.95}.type-sample-display em{display:block}.type-sample-body{font-size:26px;line-height:1.35;margin-bottom:34px}.use-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.use-card{aspect-ratio:1/1;border:1px solid var(--line);border-radius:28px;overflow:hidden;position:relative;background:#f8f4e8;display:grid;place-items:center}.use-card.dark{background:radial-gradient(circle at 70% 10%,#272727,#000 65%);color:#f8f4e8}.use-card.brand{background:var(--orange)}.use-label{position:absolute;left:24px;bottom:20px;color:rgba(21,20,15,.45)}.use-card.dark .use-label{color:rgba(248,244,232,.4)}.use-card img{max-width:44%;max-height:32%;object-fit:contain}.use-card.digital img{max-width:52%}.use-card.social .message{position:absolute;left:36px;top:36px;right:36px;font-family:var(--display);font-size:34px;letter-spacing:-.04em;line-height:1}.usage-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.usage-card{border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.38);padding:24px}.usage-card ul{margin:14px 0 0;padding-left:18px;color:var(--muted)}.files-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.file-card{border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.38);padding:18px;display:flex;justify-content:space-between;gap:14px;align-items:center}.file-card span{display:block;font-size:12px;color:var(--muted)}.toast{position:fixed;right:22px;bottom:22px;background:#000;color:#f8f4e8;border-radius:18px;padding:14px 16px;box-shadow:0 18px 50px rgba(0,0,0,.18);z-index:300;max-width:360px;display:none}.toast.show{display:block}.hidden{display:none!important}.error-list{margin:14px 0 0;padding-left:18px;color:#8a2b1a;font-size:13px}.empty-state{border:1px dashed var(--line);border-radius:18px;padding:22px;color:var(--muted);background:rgba(255,255,255,.25)}
+@media(max-width:980px){.hero-grid,.builder-grid,.logo-grid,.type-grid,.usage-grid{grid-template-columns:1fr}.meta-row,.palette-cards,.files-grid{grid-template-columns:1fr 1fr}.guide-hero,.guide-body{padding:48px 28px}.toolbar{position:static;justify-content:flex-start}.header-inner{height:auto;padding:14px 0;align-items:flex-start;flex-direction:column}.use-grid{grid-template-columns:1fr}}@media(max-width:620px){.field-row,.status-grid,.meta-row,.palette-cards,.files-grid{grid-template-columns:1fr}.color-row{grid-template-columns:1fr}.hero{padding-top:38px}.guide{border-radius:0;border-left:0;border-right:0}.wrap{width:100%}.builder .wrap,.hero .wrap{width:min(100% - 28px,1180px)}}
+</style>
+</head>
+<body>
+<header class="app-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Moving Day"><span class="brand-mark"></span><span class="brand-name">Moving Day</span></a>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#builder">Builder</a>
+      <a class="btn ghost" href="#preview">Preview</a>
+      <button class="btn primary" id="exportHtmlBtn">Export HTML</button>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow smallcaps"><span class="dot"></span> Brand Guide Builder · Clean Rebuild</div>
+        <h1 class="display">Build a guide<br><em>that feels finished.</em></h1>
+        <p>Upload messy brand files, assign each asset a role, confirm the brand system, and export a premium customer-facing HTML guide. No fake placeholders. No file-name brand titles. No broken download buttons.</p>
+      </div>
+      <aside class="status-panel">
+        <div class="status-grid">
+          <div class="status-card"><b id="assetCount">0</b><span>Assets</span></div>
+          <div class="status-card"><b id="readyCount">0</b><span>Ready roles</span></div>
+          <div class="status-card"><b id="colorCount">5</b><span>Colours</span></div>
+          <div class="status-card"><b id="issueCount">0</b><span>Issues</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="builder" id="builder">
+    <div class="wrap builder-grid">
+      <aside class="panel">
+        <div class="panel-head"><h2>01 · Project</h2><span class="smallcaps muted">Required</span></div>
+        <div class="panel-body">
+          <div class="field"><label for="brandName">Client Brand Name</label><input id="brandName" placeholder="Power Forward" required></div>
+          <div class="field"><label for="website">Client Website</label><input id="website" placeholder="powerforward25.com"></div>
+          <div class="field"><label for="tagline">Short Brand Statement</label><textarea id="tagline" placeholder="Built to move athletes, teams, and communities forward."></textarea></div>
+          <div class="field-row">
+            <div class="field"><label for="sprintType">Sprint Type</label><input id="sprintType" value="Brand Cleanup"></div>
+            <div class="field"><label for="deliveryLabel">Delivery</label><input id="deliveryLabel" placeholder="Delivered June 2026"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="displayFont">Display Font</label><input id="displayFont" value="Instrument Serif"></div>
+            <div class="field"><label for="bodyFont">Body Font</label><input id="bodyFont" value="Geist"></div>
+          </div>
+          <button class="btn orange" id="applyProjectBtn" type="button">Apply Project Info</button>
+        </div>
+
+        <div class="panel-head"><h2>02 · Assets</h2><span class="smallcaps muted">Roles</span></div>
+        <div class="panel-body">
+          <label class="dropzone" id="dropzone" for="fileInput">
+            <input id="fileInput" type="file" multiple accept="image/*,.svg,.png,.jpg,.jpeg,.webp,.pdf,.otf,.ttf,.woff,.woff2">
+            <div class="drop-title">Drop files here.</div>
+            <p>Upload logos, marks, mockups, images, and font files. Then assign a role to each asset.</p>
+            <span class="btn">Choose Files</span>
+          </label>
+          <div class="asset-list" id="assetList"><div class="empty-state">No assets uploaded yet.</div></div>
+        </div>
+
+        <div class="panel-head"><h2>03 · Colour</h2><span class="smallcaps muted">Editable</span></div>
+        <div class="panel-body">
+          <div class="color-list" id="colorList"></div>
+          <button class="btn" id="resetColorsBtn" type="button">Reset Palette</button>
+        </div>
+      </aside>
+
+      <section class="preview-shell" id="preview">
+        <div class="toolbar">
+          <button class="btn" id="generateBtn" type="button">Generate Preview</button>
+          <button class="btn primary" id="validateBtn" type="button">Validate</button>
+          <button class="btn orange" id="exportHtmlBtn2" type="button">Export HTML</button>
+        </div>
+        <article class="guide" id="guide">
+          <section class="guide-hero">
+            <div class="logo-preview-chip" id="heroLogoChip"><span class="smallcaps muted">Primary logo preview</span></div>
+            <div class="eyebrow smallcaps"><span class="dot" style="background:#f8f4e8"></span> Brand Guide · <span data-delivery-label>Delivered Month Year</span></div>
+            <h2 class="display"><span data-brand-name>Client Brand</span><br><em>Brand Identity</em></h2>
+            <p data-brand-tagline>A cleaned-up brand system built for everyday use.</p>
+            <div class="meta-row">
+              <div><span>Sprint</span><b data-sprint-type>Brand Cleanup</b></div>
+              <div><span>Delivered</span><b data-delivered>7 days</b></div>
+              <div><span>Files</span><b><span data-file-count>0</span> assets</b></div>
+              <div><span>Designed by</span><b>Moving Day</b></div>
+            </div>
+          </section>
+          <div class="guide-body">
+            <section class="guide-section">
+              <div class="overview-card">
+                <div class="smallcaps">Brand Guide Overview</div>
+                <p class="muted" id="overviewText">This guide reflects the confirmed brand assets, colors, typography, applications, usage rules, and final files added for <span data-brand-name>Client Brand</span>. Empty template placeholders are hidden from the finished export.</p>
+              </div>
+            </section>
+
+            <section class="guide-section" id="logoSection">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 01 — Logo</div>
+              <h2 class="display section-title">Your mark,<br><em>cleaned up.</em></h2>
+              <p class="section-copy">Approved logo files organized by recommended use. Use the full logo wherever there is room; use the mark for avatars, favicons, and tight placements.</p>
+              <div class="logo-grid" id="logoGrid"></div>
+            </section>
+
+            <section class="guide-section">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 02 — Colour</div>
+              <h2 class="display section-title">Five colours.<br><em>One consistent business.</em></h2>
+              <p class="section-copy">Use these values consistently across web, print, social, signage, and customer-facing materials.</p>
+              <div class="palette-strip" id="paletteStrip"></div>
+              <div class="palette-cards" id="paletteCards"></div>
+            </section>
+
+            <section class="guide-section">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 03 — Typography</div>
+              <h2 class="display section-title">Two fonts.<br><em>Used with intention.</em></h2>
+              <p class="section-copy">The recommended typography system keeps the brand expressive in headlines and clean in everyday communication.</p>
+              <div class="type-grid">
+                <div class="type-card">
+                  <h3 class="smallcaps">Display / Headings</h3>
+                  <div class="type-sample-display"><span data-brand-name>Client Brand</span><em>Sample Text</em></div>
+                  <p class="muted"><b data-display-font>Instrument Serif</b><br>Use for headlines, brand moments, quotes, and major statements.</p>
+                </div>
+                <div class="type-card">
+                  <h3 class="smallcaps">Body / UI</h3>
+                  <div class="type-sample-body">Clear message.<br>Simple system.<br>Easy to use.</div>
+                  <p class="muted"><b data-body-font>Geist</b><br>Use for body copy, captions, labels, contact info, and social posts.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="guide-section">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 04 — In Use</div>
+              <h2 class="display section-title">How it looks<br><em>in the real world.</em></h2>
+              <p class="section-copy">Four clean 1080×1080 application spaces for the customer-facing touchpoints that matter most.</p>
+              <div class="use-grid" id="useGrid"></div>
+            </section>
+
+            <section class="guide-section">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 05 — Usage</div>
+              <h2 class="display section-title">Simple rules.<br><em>Easy to follow.</em></h2>
+              <div class="usage-grid">
+                <div class="usage-card"><h3 class="smallcaps">Do</h3><ul><li>Use approved logo files only.</li><li>Keep clear space around the logo.</li><li>Use high-contrast logo/background pairings.</li><li>Keep colors consistent across channels.</li></ul></div>
+                <div class="usage-card"><h3 class="smallcaps">Do Not</h3><ul><li>Do not stretch, skew, or compress the logo.</li><li>Do not place low-contrast colors together.</li><li>Do not use screenshots as final logos.</li><li>Do not add effects that are not part of the system.</li></ul></div>
+              </div>
+            </section>
+
+            <section class="guide-section">
+              <div class="section-kicker smallcaps"><span class="dot"></span> 06 — Files</div>
+              <h2 class="display section-title">Everything you need,<br><em>ready to use.</em></h2>
+              <p class="section-copy">Download links reflect the assets uploaded and assigned in the builder. Missing files are automatically hidden.</p>
+              <div class="files-grid" id="filesGrid"></div>
+            </section>
+          </div>
+        </article>
+      </section>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const roles = [
+  ["", "Choose role"], ["primary-logo", "Primary Logo"], ["secondary-logo", "Secondary Logo"], ["icon-mark", "Icon / Mark"], ["light-logo", "Light Logo"], ["dark-logo", "Dark Logo"], ["photo", "Photo"], ["mockup", "Mockup"], ["font", "Font"], ["do-not-use", "Do Not Use"]
+];
+const defaultColors = [
+  {name:"Primary Black", hex:"#000000"}, {name:"Power Orange", hex:"#FFA020"}, {name:"Warm Neutral", hex:"#F1ECDF"}, {name:"Soft White", hex:"#FBF8F0"}, {name:"Deep Charcoal", hex:"#15140F"}
+];
+let assets = [];
+let colors = structuredClone(defaultColors);
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+function slugify(value){return String(value||"brand").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"brand"}
+function toast(msg){const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._timer); t._timer=setTimeout(()=>t.classList.remove("show"),3600)}
+function readFileAsDataURL(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+function isImage(asset){return String(asset.type||"").startsWith("image/") || /\.svg$/i.test(asset.name)}
+function roleLabel(role){return (roles.find(r=>r[0]===role)||[])[1]||role}
+function getProject(){
+  return {
+    brandName: $("#brandName").value.trim(), website: $("#website").value.trim(), tagline: $("#tagline").value.trim() || "A cleaned-up brand system built for everyday use.",
+    sprintType: $("#sprintType").value.trim() || "Brand Cleanup", deliveryLabel: $("#deliveryLabel").value.trim() || "Delivered Month Year",
+    displayFont: $("#displayFont").value.trim() || "Instrument Serif", bodyFont: $("#bodyFont").value.trim() || "Geist"
+  }
+}
+function assetByRole(role){return assets.find(a=>a.role===role && a.role!=="do-not-use" && isImage(a))}
+function allUsableAssets(){return assets.filter(a=>a.role!=="do-not-use")}
+function chooseLogo(bg){
+  if(bg==="dark") return assetByRole("light-logo") || assetByRole("primary-logo") || assetByRole("secondary-logo") || assets.find(isImage);
+  if(bg==="brand") return assetByRole("dark-logo") || assetByRole("light-logo") || assetByRole("primary-logo") || assetByRole("secondary-logo") || assets.find(isImage);
+  return assetByRole("primary-logo") || assetByRole("dark-logo") || assetByRole("secondary-logo") || assets.find(isImage);
+}
+function textColor(hex){
+  const h=String(hex||"#000").replace("#",""); const full=h.length===3?h.split("").map(x=>x+x).join(""):h; const r=parseInt(full.slice(0,2),16)||0,g=parseInt(full.slice(2,4),16)||0,b=parseInt(full.slice(4,6),16)||0; const yiq=(r*299+g*587+b*114)/1000; return yiq>145?"#15140f":"#fbf8f0";
+}
+function renderColorsEditor(){
+  $("#colorList").innerHTML = colors.map((c,i)=>`<div class="color-row" data-color-index="${i}"><input aria-label="Color name" value="${escapeHtml(c.name)}" data-color-name><input aria-label="Hex value" value="${escapeHtml(c.hex)}" data-color-hex><input aria-label="Color picker" type="color" value="${validHex(c.hex)?c.hex:'#000000'}" data-color-picker></div>`).join("");
+  $$('[data-color-name]').forEach((el,i)=>el.addEventListener('input',()=>{colors[i].name=el.value; renderPreview()}));
+  $$('[data-color-hex]').forEach((el,i)=>el.addEventListener('input',()=>{colors[i].hex=normalizeHex(el.value); const picker=el.parentElement.querySelector('[data-color-picker]'); if(validHex(colors[i].hex)) picker.value=colors[i].hex; renderPreview()}));
+  $$('[data-color-picker]').forEach((el,i)=>el.addEventListener('input',()=>{colors[i].hex=el.value.toUpperCase(); el.parentElement.querySelector('[data-color-hex]').value=colors[i].hex; renderPreview()}));
+}
+function validHex(v){return /^#[0-9a-f]{6}$/i.test(String(v||""))}
+function normalizeHex(v){v=String(v||"").trim(); if(!v.startsWith('#')) v='#'+v; return v.toUpperCase()}
+function escapeHtml(str){return String(str||"").replace(/[&<>"']/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[m]))}
+async function addFiles(fileList){
+  for(const file of Array.from(fileList||[])){
+    const data = await readFileAsDataURL(file);
+    const guessed = guessRole(file.name, file.type);
+    assets.push({id:crypto.randomUUID(), name:file.name, type:file.type || guessType(file.name), size:file.size, data, url:data, role:guessed});
+  }
+  renderAssets(); renderPreview(); toast(`${fileList.length} file${fileList.length===1?'':'s'} added.`);
+}
+function guessType(name){if(/\.svg$/i.test(name))return 'image/svg+xml'; if(/\.(png|jpe?g|webp|gif)$/i.test(name))return 'image/*'; if(/\.(otf|ttf|woff2?)$/i.test(name))return 'font/*'; return 'file'}
+function guessRole(name,type){const n=name.toLowerCase(); if(/font|\.otf|\.ttf|\.woff/.test(n))return 'font'; if(/icon|mark|avatar|favicon/.test(n))return 'icon-mark'; if(/white|light|reverse/.test(n))return 'light-logo'; if(/black|dark/.test(n))return 'dark-logo'; if(/logo|svg|png/.test(n) && String(type).startsWith('image/'))return assets.some(a=>a.role==='primary-logo')?'secondary-logo':'primary-logo'; return ''}
+function renderAssets(){
+  $("#assetCount").textContent = assets.length;
+  $("#readyCount").textContent = assets.filter(a=>a.role && a.role!=="do-not-use").length;
+  if(!assets.length){$("#assetList").innerHTML='<div class="empty-state">No assets uploaded yet.</div>'; return}
+  $("#assetList").innerHTML = assets.map(a=>`<div class="asset-item" data-id="${a.id}">${isImage(a)?`<img class="asset-thumb" src="${a.data}" alt="">`:`<div class="asset-thumb" style="display:grid;place-items:center;font-size:10px;font-weight:800;">FILE</div>`}<div class="asset-meta"><div class="asset-name" title="${escapeHtml(a.name)}">${escapeHtml(a.name)}</div><select data-role>${roles.map(r=>`<option value="${r[0]}" ${a.role===r[0]?'selected':''}>${r[1]}</option>`).join('')}</select></div></div>`).join("");
+  $$('[data-role]').forEach(sel=>sel.addEventListener('change',e=>{const id=e.target.closest('[data-id]').dataset.id; const a=assets.find(x=>x.id===id); if(a){a.role=e.target.value; renderAssets(); renderPreview();}}));
+}
+function renderPreview(){
+  const p=getProject();
+  $$('[data-brand-name]').forEach(el=>el.textContent=p.brandName || 'Client Brand');
+  $$('[data-brand-tagline]').forEach(el=>el.textContent=p.tagline);
+  $$('[data-brand-website]').forEach(el=>el.textContent=p.website || 'clientwebsite.com');
+  $$('[data-delivery-label]').forEach(el=>el.textContent=p.deliveryLabel);
+  $$('[data-sprint-type]').forEach(el=>el.textContent=p.sprintType);
+  $$('[data-display-font]').forEach(el=>el.textContent=p.displayFont);
+  $$('[data-body-font]').forEach(el=>el.textContent=p.bodyFont);
+  $$('[data-file-count]').forEach(el=>el.textContent=allUsableAssets().length);
+  document.documentElement.style.setProperty('--orange', colors[1]?.hex || '#FFA020');
+  renderHeroLogo(); renderLogoCards(); renderPalette(); renderUseCards(); renderFiles(); updateIssues();
+}
+function img(asset, alt=''){return asset?`<img src="${asset.data}" alt="${escapeHtml(alt||asset.name)}">`:''}
+function renderHeroLogo(){const logo=chooseLogo('light'); $("#heroLogoChip").innerHTML = logo ? img(logo,'Primary logo') : '<span class="smallcaps muted">Primary logo preview</span>'}
+function renderLogoCards(){
+  const cards=[
+    {title:'Primary Logo', role:'primary-logo', asset:assetByRole('primary-logo')||chooseLogo('light'), bg:'light', note:'Recommended for websites, headers, proposals, signage, and everyday brand use.'},
+    {title:'Dark Background Version', role:'light-logo', asset:assetByRole('light-logo')||chooseLogo('dark'), bg:'dark', note:'Use on black or dark brand fields where the logo needs strong contrast.'},
+    {title:'Color Background Version', role:'dark-logo', asset:assetByRole('dark-logo')||chooseLogo('brand'), bg:'brand-bg', note:'Use when the mark needs to live directly inside the brand palette.'},
+    {title:'Icon Mark', role:'icon-mark', asset:assetByRole('icon-mark'), bg:'light icon', note:'Use for avatars, favicons, app icons, embroidery, and tight spaces.'}
+  ].filter(c=>c.asset);
+  $("#logoGrid").innerHTML = cards.length ? cards.map(c=>`<article class="brand-card ${c.bg}"><div class="card-top"><span class="smallcaps">${c.title}</span>${downloadLink(c.asset)}</div><div class="card-stage">${img(c.asset,c.title)}</div><div class="card-note">${c.note}</div></article>`).join('') : '<div class="empty-state">Assign a Primary Logo role to at least one uploaded image.</div>';
+}
+function downloadLink(asset){return asset?`<a class="download" href="${asset.data}" download="${slugify(getProject().brandName)}-${slugify(roleLabel(asset.role)||asset.name)}">Download</a>`:''}
+function renderPalette(){
+  $("#paletteStrip").innerHTML = colors.map(c=>`<div class="palette-block" style="background:${c.hex};color:${textColor(c.hex)}">${escapeHtml(c.hex)}</div>`).join('');
+  $("#paletteCards").innerHTML = colors.map(c=>`<div class="swatch-card"><div class="swatch-dot" style="background:${c.hex}"></div><b>${escapeHtml(c.name||'Brand Colour')}</b><code>${escapeHtml(c.hex)}</code><code>RGB ${hexToRgb(c.hex)}</code></div>`).join('');
+  $("#colorCount").textContent=colors.length;
+}
+function hexToRgb(hex){const h=String(hex||'#000000').replace('#',''); const r=parseInt(h.slice(0,2),16)||0,g=parseInt(h.slice(2,4),16)||0,b=parseInt(h.slice(4,6),16)||0; return `${r}, ${g}, ${b}`}
+function renderUseCards(){
+  const p=getProject();
+  const profile=chooseLogo('dark'), digital=chooseLogo('brand'), print=chooseLogo('light'), social=chooseLogo('light');
+  const cards=[
+    {cls:'dark', label:'01 · Profile', asset:profile, extra:''},
+    {cls:'brand digital', label:'02 · Digital', asset:digital, extra:p.website?`<div class="smallcaps" style="position:absolute;bottom:86px;left:0;right:0;text-align:center;color:inherit;opacity:.82">${escapeHtml(p.website)}</div>`:''},
+    {cls:'', label:'03 · Print', asset:print, extra:''},
+    {cls:'social', label:'04 · Social', asset:social, extra:`<div class="message">${escapeHtml(p.brandName || 'Client Brand')}</div>`}
+  ];
+  $("#useGrid").innerHTML = cards.map(c=>`<article class="use-card ${c.cls}">${c.extra}${img(c.asset,c.label)}<div class="use-label smallcaps">${c.label}</div></article>`).join('');
+}
+function renderFiles(){
+  const usable=allUsableAssets().filter(a=>a.role && a.role!=="do-not-use");
+  $("#filesGrid").innerHTML = usable.length ? usable.map(a=>`<div class="file-card"><div><b>${roleLabel(a.role)}</b><span>${escapeHtml(a.name)}</span></div>${downloadLink(a)}</div>`).join('') : '<div class="empty-state">Assign roles to uploaded files to show final download cards.</div>';
+}
+function validateGuide(){
+  const p=getProject(); const errors=[];
+  if(!p.brandName) errors.push('Client brand name is missing.');
+  if(!assetByRole('primary-logo')) errors.push('Primary logo is missing. Assign one uploaded image as Primary Logo.');
+  if(!colors.length || colors.some(c=>!validHex(c.hex))) errors.push('Color palette has a missing or invalid HEX value.');
+  if(document.body.innerText.includes('Power+Forward+Logo')) errors.push('File-name brand title still appears somewhere.');
+  if(p.deliveryLabel==='Delivered Month Year') errors.push('Delivery label still uses placeholder copy.');
+  const fakeDownloads=$$('.download').filter(a=>!a.getAttribute('href'));
+  if(fakeDownloads.length) errors.push('One or more download buttons are not connected to real files.');
+  $("#issueCount").textContent=errors.length;
+  return errors;
+}
+function updateIssues(){validateGuide()}
+function showValidation(){const errors=validateGuide(); if(!errors.length){toast('Guide is ready to export.'); return true} toast('Fix before export: ' + errors.join(' ')); return false}
+function exportHtml(){
+  if(!showValidation()) return;
+  const clone=document.documentElement.cloneNode(true);
+  clone.querySelectorAll('script,.app-header,.builder>.wrap>aside,.toolbar,.toast').forEach(el=>el.remove());
+  clone.querySelectorAll('.builder-grid').forEach(el=>el.className='');
+  clone.querySelectorAll('.preview-shell').forEach(el=>el.className='');
+  clone.querySelectorAll('#preview').forEach(el=>el.removeAttribute('id'));
+  const html='<!DOCTYPE html>\n'+clone.outerHTML.replace('<title>Moving Day · Brand Guide Builder</title>',`<title>${escapeHtml(getProject().brandName)} Brand Identity</title>`);
+  const blob=new Blob([html],{type:'text/html'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`${slugify(getProject().brandName)}-brand-guide.html`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast('Final HTML exported.');
+}
+function wire(){
+  renderColorsEditor(); renderAssets(); renderPreview();
+  $('#fileInput').addEventListener('change',e=>addFiles(e.target.files));
+  const dz=$('#dropzone'); ['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('drag')})); ['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove('drag')})); dz.addEventListener('drop',e=>addFiles(e.dataTransfer.files));
+  ['brandName','website','tagline','sprintType','deliveryLabel','displayFont','bodyFont'].forEach(id=>$('#'+id).addEventListener('input',renderPreview));
+  $('#applyProjectBtn').addEventListener('click',()=>{renderPreview();toast('Project info applied.')});
+  $('#generateBtn').addEventListener('click',()=>{renderPreview();toast('Preview regenerated.')});
+  $('#validateBtn').addEventListener('click',showValidation);
+  $('#exportHtmlBtn').addEventListener('click',exportHtml); $('#exportHtmlBtn2').addEventListener('click',exportHtml);
+  $('#resetColorsBtn').addEventListener('click',()=>{colors=structuredClone(defaultColors);renderColorsEditor();renderPreview();toast('Palette reset.')});
+}
+wire();
+</script>
+</body>
+</html>
